@@ -1,89 +1,44 @@
 # Requirements: Customer Voice CR Intake
 
 **Defined:** 2026-06-18
-**Core Value:** Turn casual customer change requests into scoped, estimated, approval-ready Rocketlane CRs without letting scope creep slip through email or calls.
+**Core Value:** Turn one casual customer change request into a scoped, estimated, approval-ready Rocketlane CR.
 
 ## v1 Requirements
 
-### Demo Context
+### One Demo Scenario
 
-- [ ] **CTX-01**: User can view the Peloton SFMC implementation context with project phase, go-live timing, scoped items, explicit exclusions, risks, and prior context.
-- [ ] **CTX-02**: User can see which Nitro-style evidence supports the current project context.
-- [ ] **CTX-03**: User can run the demo from seeded context if live Nitro access is unavailable.
-
-### Voice Intake
-
-- [ ] **VOICE-01**: User can start a customer voice CR intake flow.
-- [ ] **VOICE-02**: User can capture or load the inactive-member winback request transcript.
-- [ ] **VOICE-03**: ElevenLabs asks clarifying questions about channel, inactivity thresholds, and discount launch requirement.
-- [ ] **VOICE-04**: User can use a typed or pre-recorded fallback if ElevenLabs is unavailable.
-
-### Impact Analysis
-
-- [ ] **IMPACT-01**: Claude compares the customer request against current scope and identifies the scope delta.
-- [ ] **IMPACT-02**: Claude returns structured JSON containing clarifying questions, estimates, risks, recommendation, and Rocketlane payload.
-- [ ] **IMPACT-03**: User can view estimated time impact for email-only batch, real-time discount logic, and SMS/push variants.
-- [ ] **IMPACT-04**: User can view a recommendation that the CR requires human approval before launch inclusion.
-
-### Rocketlane Output
-
-- [ ] **RL-01**: User can create a pending approval CR/task/form with title, source, transcript, scope delta, estimate, risks, owner, and evidence.
-- [ ] **RL-02**: User can see an exact Rocketlane create payload if live writeback is unavailable.
-- [ ] **RL-03**: Created output is marked Pending Human Approval and never auto-approved.
-
-### Demo Readiness
-
-- [ ] **DEMO-01**: User can complete the full demo flow in 3 minutes.
-- [ ] **DEMO-02**: User can show a fallback path for Nitro, ElevenLabs, and Rocketlane without changing the story.
-- [ ] **DEMO-03**: User can explain how each hackathon tool is used and why it matters.
-
-## v2 Requirements
-
-### Expansion
-
-- **EXP-01**: Support multiple CR scenarios beyond inactive-member winback.
-- **EXP-02**: Pull real Nitro/Rocketlane data for arbitrary projects.
-- **EXP-03**: Add configurable rate cards and margin rules.
-- **EXP-04**: Add Slack/email ingestion for casual CR detection.
-- **EXP-05**: Add approval workflow notifications after CR creation.
+- [ ] **DEMO-01**: Show Peloton SFMC project context with in-scope work, out-of-scope work, timeline, and risks.
+- [ ] **DEMO-02**: Capture or load the customer request for an inactive-member winback journey.
+- [ ] **DEMO-03**: Ask three clarifying questions before estimating.
+- [ ] **DEMO-04**: Show scope delta, impact estimate, risks, and recommendation.
+- [ ] **DEMO-05**: Create or simulate a Rocketlane Pending Human Approval CR.
+- [ ] **DEMO-06**: Finish the whole flow in 3 minutes with fallback data if any tool access breaks.
 
 ## Out of Scope
 
 | Feature | Reason |
 |---------|--------|
-| Real Peloton production data | Not available and not needed for hackathon demo |
-| Verified Peloton SFMC implementation claim | Publicly unverified; use fictionalized realistic scenario |
-| Full CR lifecycle management | Hackathon scope is intake, impact analysis, and pending approval creation |
-| Auto-approval | Violates trust boundary and weakens PS credibility |
-| Generic multi-account support | One strong story beats a shallow generic product |
+| Multiple CR scenarios | One strong story is enough for a hackathon |
+| Full CR lifecycle | Demo only needs intake → impact → pending approval |
+| Real Peloton data | Not available; use fictionalized demo context |
+| Auto-approval | Human approval is the trust boundary |
+| Generic product settings | Not needed for judges |
 
 ## Traceability
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CTX-01 | Phase 1 | Pending |
-| CTX-02 | Phase 1 | Pending |
-| CTX-03 | Phase 1 | Pending |
-| VOICE-01 | Phase 2 | Pending |
-| VOICE-02 | Phase 2 | Pending |
-| VOICE-03 | Phase 3 | Pending |
-| VOICE-04 | Phase 3 | Pending |
-| IMPACT-01 | Phase 2 | Pending |
-| IMPACT-02 | Phase 2 | Pending |
-| IMPACT-03 | Phase 2 | Pending |
-| IMPACT-04 | Phase 2 | Pending |
-| RL-01 | Phase 4 | Pending |
-| RL-02 | Phase 4 | Pending |
-| RL-03 | Phase 4 | Pending |
-| DEMO-01 | Phase 5 | Pending |
-| DEMO-02 | Phase 5 | Pending |
-| DEMO-03 | Phase 5 | Pending |
+| DEMO-01 | Phase 1 | Pending |
+| DEMO-02 | Phase 2 | Pending |
+| DEMO-03 | Phase 2 | Pending |
+| DEMO-04 | Phase 2 | Pending |
+| DEMO-05 | Phase 2 | Pending |
+| DEMO-06 | Phase 3 | Pending |
 
 **Coverage:**
-- v1 requirements: 17 total
-- Mapped to phases: 17
+- v1 requirements: 6 total
+- Mapped to phases: 6
 - Unmapped: 0
 
 ---
-*Requirements defined: 2026-06-18*
-*Last updated: 2026-06-18 after initialization*
+*Last updated: 2026-06-18 after hackathon scope cut*
