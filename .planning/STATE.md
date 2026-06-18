@@ -23,8 +23,9 @@ Initialized and scope-cut for hackathon speed. Ready for `$gsd-plan-phase 1`.
 - Important caveat: Peloton/SFMC scenario is fictionalized and realistic, not verified as a real implementation.
 - Lovable sandbox access for `kush@peazylabs.com` was missing; access request was emailed to `skyler.talley@lovable.dev`.
 - Rocketlane account readiness was uncertain from Gmail evidence; fallback payload path is required.
-- Scope cut on 2026-06-18 from 5 phases / 17 requirements to 3 phases / 7 requirements.
+- Scope cut on 2026-06-18 from 5 phases / 17 requirements to 3 phases / 8 requirements.
 - ElevenLabs is explicitly required in Phase 2 as the clarifying voice agent and CR summary readback.
+- Lovable is explicitly required in Phase 1 as the working web app interface: context panel, voice intake surface, impact preview, and PM approval action.
 
 ## Next Command
 

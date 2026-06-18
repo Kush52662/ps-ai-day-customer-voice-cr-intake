@@ -7,13 +7,14 @@
 
 ### One Demo Scenario
 
-- [ ] **DEMO-01**: Show Peloton SFMC project context with in-scope work, out-of-scope work, timeline, and risks.
-- [ ] **DEMO-02**: Capture or load the customer request for an inactive-member winback journey.
-- [ ] **DEMO-03**: ElevenLabs voice agent asks three clarifying questions before estimating.
-- [ ] **DEMO-04**: ElevenLabs voice agent reads back the proposed CR summary and approval recommendation.
-- [ ] **DEMO-05**: Show scope delta, impact estimate, risks, and recommendation.
-- [ ] **DEMO-06**: Create or simulate a Rocketlane Pending Human Approval CR.
-- [ ] **DEMO-07**: Finish the whole flow in 3 minutes with fallback data if any tool access breaks.
+- [ ] **DEMO-01**: Nitro-style context shows Peloton SFMC project scope, exclusions, timeline, risks, and evidence.
+- [ ] **DEMO-02**: Lovable provides the working web app interface: project context panel, voice intake surface, impact preview, and PM approval action.
+- [ ] **DEMO-03**: Capture or load the customer request for an inactive-member winback journey.
+- [ ] **DEMO-04**: ElevenLabs voice agent asks three clarifying questions before estimating.
+- [ ] **DEMO-05**: ElevenLabs voice agent reads back the proposed CR summary and approval recommendation.
+- [ ] **DEMO-06**: Claude shows scope delta, impact estimate, risks, and recommendation.
+- [ ] **DEMO-07**: Create or simulate a Rocketlane Pending Human Approval CR.
+- [ ] **DEMO-08**: Finish the whole flow in 3 minutes with fallback data if any tool access breaks.
 
 ## Out of Scope
 
@@ -30,16 +31,17 @@
 | Requirement | Phase | Status |
 |-------------|-------|--------|
 | DEMO-01 | Phase 1 | Pending |
-| DEMO-02 | Phase 2 | Pending |
+| DEMO-02 | Phase 1 | Pending |
 | DEMO-03 | Phase 2 | Pending |
 | DEMO-04 | Phase 2 | Pending |
 | DEMO-05 | Phase 2 | Pending |
 | DEMO-06 | Phase 2 | Pending |
-| DEMO-07 | Phase 3 | Pending |
+| DEMO-07 | Phase 2 | Pending |
+| DEMO-08 | Phase 3 | Pending |
 
 **Coverage:**
-- v1 requirements: 7 total
-- Mapped to phases: 7
+- v1 requirements: 8 total
+- Mapped to phases: 8
 - Unmapped: 0
 
 ---

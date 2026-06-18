@@ -27,7 +27,9 @@ Next command after initialization:
 ## Build Constraints
 
 - Build a thin end-to-end walking skeleton for the hackathon.
-- Use Lovable for the UI if sandbox access is available.
+- Use Lovable as the interface layer if sandbox access is available: working web app, context panel, voice intake surface, impact preview, and PM approval action.
+- Use Nitro as the context layer: project scope, exclusions, timeline, risks, and evidence.
+- Use Claude as the reasoning layer: scope delta, estimate, risks, recommendation, and Rocketlane payload.
 - Use seeded fallback data for Nitro, Rocketlane, and ElevenLabs if credentials are incomplete.
 - ElevenLabs must ask clarifying questions, not just narrate.
 - Rocketlane output must be Pending Human Approval, never auto-approved.
