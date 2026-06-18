@@ -30,11 +30,11 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| DEMO-01 | Phase 1 | Pending |
-| DEMO-02 | Phase 1 | Pending |
+| DEMO-01 | Phase 2 | Pending |
+| DEMO-02 | Phase 2 | Pending |
 | DEMO-03 | Phase 2 | Pending |
-| DEMO-04 | Phase 2 | Pending |
-| DEMO-05 | Phase 2 | Pending |
+| DEMO-04 | Phase 1 | Pending |
+| DEMO-05 | Phase 1 | Pending |
 | DEMO-06 | Phase 2 | Pending |
 | DEMO-07 | Phase 2 | Pending |
 | DEMO-08 | Phase 3 | Pending |
