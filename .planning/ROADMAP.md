@@ -25,13 +25,14 @@ Hackathon build. One scenario. One end-to-end demo. No platform roadmap.
 **Goal:** Run the customer request through clarification, impact analysis, and Rocketlane pending CR output.
 **Mode:** mvp
 
-**Requirements:** DEMO-02, DEMO-03, DEMO-04, DEMO-05
+**Requirements:** DEMO-02, DEMO-03, DEMO-04, DEMO-05, DEMO-06
 
 **Success Criteria**:
 1. Customer request is captured or loaded.
-2. Three clarifying questions are asked.
-3. Impact panel shows scope delta, estimate, risks, and recommendation.
-4. Create action produces a Pending Human Approval Rocketlane record or exact fallback payload.
+2. ElevenLabs voice agent asks the three clarifying questions.
+3. ElevenLabs voice agent reads back the proposed CR summary and recommendation.
+4. Impact panel shows scope delta, estimate, risks, and recommendation.
+5. Create action produces a Pending Human Approval Rocketlane record or exact fallback payload.
 
 **UI hint:** yes
 
@@ -40,7 +41,7 @@ Hackathon build. One scenario. One end-to-end demo. No platform roadmap.
 **Goal:** Make the demo survive the room.
 **Mode:** mvp
 
-**Requirements:** DEMO-06
+**Requirements:** DEMO-07
 
 **Success Criteria**:
 1. Full demo runs in 3 minutes.
@@ -58,10 +59,11 @@ Hackathon build. One scenario. One end-to-end demo. No platform roadmap.
 | DEMO-03 | Phase 2 | Pending |
 | DEMO-04 | Phase 2 | Pending |
 | DEMO-05 | Phase 2 | Pending |
-| DEMO-06 | Phase 3 | Pending |
+| DEMO-06 | Phase 2 | Pending |
+| DEMO-07 | Phase 3 | Pending |
 
 ## Validation
 
-- v1 requirements covered: 6/6
+- v1 requirements covered: 7/7
 - Unmapped requirements: 0
 - Recommended next command: `$gsd-plan-phase 1`
